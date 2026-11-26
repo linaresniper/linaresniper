@@ -7,7 +7,7 @@
 Construyo productos web completos: interfaz, datos, autenticación e inteligencia artificial.
 Me importa que funcionen en un celular de gama baja, con datos limitados y con lector de pantalla.
 
-[Portfolio](https://rodrigo-linares.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rodrigo-linares-3a25b1452) · [Email](mailto:rodrigolinares674@gmail.com)
+[Portfolio](https://rodrigolinares.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rodrigo-linares-3a25b1452) · [Email](mailto:rodrigolinares674@gmail.com)
 
 **Disponible para pasantías en empresas** · inglés B1–B2 · graduación 2027
 
@@ -47,4 +47,4 @@ Graduación en 2027. Busco una pasantía donde aprender de un equipo y aportar e
 
 *English: student and web developer from El Salvador. I build end-to-end web products with React,
 Supabase and AI, with accessibility in mind. Open to company internships. See the
-[English portfolio](https://rodrigo-linares.vercel.app/en/).*
+[English portfolio](https://rodrigolinares.vercel.app/en/).*
