@@ -29,7 +29,7 @@ Me importa que funcionen en un celular de gama baja, con datos limitados y con l
 ## Stack
 
 React · Astro · JavaScript · TypeScript · Python · Supabase · PostgreSQL · Groq · Gemini ·
-Three.js · WebXR · Tailwind · Vercel · Figma · Playwright
+Three.js · WebXR · Vercel · Figma
 
 ## Formación
 
