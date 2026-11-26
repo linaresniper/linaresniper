@@ -33,8 +33,10 @@ Three.js · WebXR · Tailwind · Vercel · Figma · Playwright
 
 ## Formación
 
-Bachillerato en **¡Supérate! Hilasal**, con formación en inglés, informática y valores.
-Graduación en 2027. Busco una pasantía donde aprender de un equipo y aportar en frontend, datos o IA.
+Bachillerato en el **Complejo Educativo Soldado Oscar Antonio Ortiz Reyes**. Además curso
+**¡Supérate! Hilasal**, un programa de becas con inglés, informática y valores, así que ando en
+jornada doble de estudio. Graduación en 2027. Busco una pasantía donde aprender de un equipo y
+aportar en frontend, datos o IA.
 
 ## Contacto
 
